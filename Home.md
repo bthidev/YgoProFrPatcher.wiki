@@ -1,7 +1,7 @@
 # [Tutoriel FR](https://github.com/speedi57/YgoProFrPatcher/wiki/Ygopro-Launcher-Tutoriel-FR) | [Tutorial ES](https://github.com/speedi57/YgoProFrPatcher/wiki/Ygopro-Launcher-Tutorial-ES)
 
 ## Features FR:
-- Mise à jour automatique des cartes français depuis [Yugipedia](https://yugipedia.com/wiki/Yugipedia), si vous voyez une erreur de traduction allez vérifier d'abord sur le site avant de la signaler.
+- Mise à jour automatique des cartes en français depuis [Yugipedia](https://yugipedia.com/wiki/Yugipedia), si vous voyez une erreur de traduction allez vérifier d'abord sur le site avant de la signaler.
 - Mise à jour de l'interface en Français et Espagnol proposé par L.A pour signalez une erreur dans l'interface : [ici](https://github.com/LucienAclantis/ypfr).
 - Retour à la version anglaise d'origine si besoin.
 - Compatibilité avec le bugfix.
