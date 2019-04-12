@@ -1,6 +1,6 @@
 ![](https://cdn2.iconfinder.com/data/icons/flags_gosquared/64/France_flat.png)
 # Ygopro Launcher Tutoriel
-Permets de changez la langue de l'interface et des cartes à tout moment et mettre à jour automatiquement les traductions.
+Permets de changer la langue de l'interface et des cartes à tout moment et mettre à jour automatiquement les traductions.
 - Télécharger mon Launcher [ici](https://github.com/speedi57/YgoProFrPatcher/releases).
 - Placez les fichiers dans le même dossier que Ygopro Percy.
 - Faudra lancer YgoproLauncher et sélectionnez votre langue pour l'interface et pour les cartes.
