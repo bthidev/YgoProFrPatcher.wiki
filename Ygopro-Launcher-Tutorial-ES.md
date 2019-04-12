@@ -1,6 +1,6 @@
 ![](https://cdn2.iconfinder.com/data/icons/flags_gosquared/64/Spain_flat.png)
 # Ygopro Launcher Tutorial
-Permite cambiar el idioma de la interfaz y de las cartas en cualquier momento.
+Permite cambiar el idioma de la interfaz y las cartas en cualquier momento y actualizar automáticamente las traducciones.
 - Descargar su Launcher [aqui](https://github.com/speedi57/YgoProFrPatcher/releases).
 - Poner los archivos en las misma carpeta que Ygopro Percy.
 - Habrá que lanzar YgoproLauncher y seleccione su idioma para la interfaz y para las cartas.
