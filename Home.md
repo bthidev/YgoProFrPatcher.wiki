@@ -8,7 +8,7 @@
 - Disponible Windows - MAC.
 
 ## Features ES:
-- Actualización automática de las cartas en español desde [Yugipedia](https://yugipedia.com/wiki/Yugipedia)
+- Actualización automática de las cartas en español desde [Yugipedia](https://yugipedia.com/wiki/Yugipedia), si ve un error de traducción, verifique primero en Yugipedia antes de reportarlo.
 - Actualización de la interfaz en francés y español propuesta por L.A para informar un error en la interfaz: [aquí](https://github.com/LucienAclantis/ypfr/issues).
 - Regrese a la versión original en inglés si es necesario.
 - Compatibilidad con el bugfix.
