@@ -13,6 +13,4 @@ Puedes descargar los archivos manualmente si quieres modificar un poco.
 - Reemplazar el archivo cards.cdb de su Ygorpo Percy por el de la carpeta ES para tener las cartas en español.
 - Para volver a ponerlo en inglés, vuelva a descargar Ygopro Percy y reemplace cards.cdb y strings.conf con los originales.
 
-Gracias à [KServantes](https://github.com/KServantes/ygopro-percy-es) por la cards.cdb en español.
-
 _wiki by L.A_
