@@ -13,7 +13,3 @@
 - Regrese a la versión original en inglés si es necesario.
 - Compatibilidad con el bugfix.
 - Disponible Windows - MAC.
-
-
-
-_wiki by L.A_
