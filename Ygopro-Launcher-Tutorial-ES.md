@@ -1,7 +1,7 @@
 ![Spanish](https://cdn3.iconfinder.com/data/icons/142-mini-country-flags-16x16px/32/flag-spain2x.png)
 # NEW ! Ygopro Multi
 La herramienta de traducción está disponible directamente en Pipas APP, una aplicación multiplataforma que reúne todos los servicios de nuestro equipo. Aún puede usar Ygopro Launcher, Ygopro Multi es más simple de instalar y se actualizará con más frecuencia.
-- Descargue Pipas APP aquí:[https://team13.fr/pipas/#télécharger](https://team13.fr/pipas/#télécharger)
+- Descargue Pipas APP aquí: [https://team13.fr/pipas/#télécharger](https://team13.fr/pipas/#télécharger)
 - Instala la aplicación.
 - Vaya al menú **Ygopro Multi**.
 - Con el botón **Examinar** Seleccione el .exe de Ygopro Percy en su carpeta de instalación.
