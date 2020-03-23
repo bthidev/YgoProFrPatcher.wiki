@@ -1,4 +1,4 @@
-!![French](https://cdn3.iconfinder.com/data/icons/142-mini-country-flags-16x16px/32/flag-france2x.png)
+![French](https://cdn3.iconfinder.com/data/icons/142-mini-country-flags-16x16px/32/flag-france2x.png)
 # NEW ! Ygopro Multi
 L'outil de traductions est disponible directement sur Pipas APP une application multiplateforme qui réunit tous les services de notre team vous pouvez toujours utiliser Ygopro Launcher, Ygopro Multi est juste plus simple à installer et sera plus souvent mis à jour.
 - Télécharger Pipas APP ici : [https://team13.fr/pipas/#télécharger](https://team13.fr/pipas/#télécharger)
